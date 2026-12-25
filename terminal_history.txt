@@ -75,3 +75,91 @@ rm 'terminal_history.txt'
 (venv) git rm  .\terminal_history.txt
 
 ]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) python src/logger.py
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) python .\src\exception.py
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git status]
+git: 'status]' is not a git command. See 'git --help'.
+
+The most similar command is
+        status
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git status
+nothing added to commit but untracked files present (use "git add"
+to track)
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git add .
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git commit -m "logging and exception"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git push origin main
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) pip install -r requirements.txt
+at the start of dependency specifier
+    '''#this is map to setup.py file in the current directory so th
+at we can install
+    ^ (from line 9 of requirements.txt)
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) pip install -r requirements.txt
+
+[notice] A new release of pip is available: 25.3 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+ERROR: Invalid requirement: "'''#this is map to setup.py file in th
+e current directory so that we can install": Expected package name
+at the start of dependency specifier
+    '''#this is map to setup.py file in the current directory so th
+at we can install
+    ^ (from line 9 of requirements.txt)
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) pip install -r requirements.txt
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) pip install -r requirements.txt
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) pip install -r requirements.txt
+Successfully installed catboost-1.2.10 graphviz-0.21 plotly-7.3.0 six-1.17.0 xgboost-3.5.0
+
+[notice] A new release of pip is available: 25.3 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git add .
+warning: in the working copy of 'notebook/1 . EDA STUDENT PERFORMAN
+CE .ipynb', LF will be replaced by CRLF the next time Git touches i
+t
+warning: in the working copy of 'notebook/2. MODEL TRAINING.ipynb',
+ LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebook/catboost_info/catboost_tr
+aining.json', LF will be replaced by CRLF the next time Git touches
+ it
+warning: in the working copy of 'notebook/catboost_info/learn_error
+.tsv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebook/catboost_info/time_left.t
+sv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'notebook/data/stud.csv', LF will b
+e replaced by CRLF the next time Git touches it
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git status
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git push origin main
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git push -u origin main
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git add .
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git status
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git status
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
