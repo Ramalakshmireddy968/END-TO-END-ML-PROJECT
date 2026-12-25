@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+-e .    '''#this is map to setup.py file in the current directory so that we can install 
+        the package in editable mode.it will install 
+        the package in such a way that any changes made
+        to the source code will be reflected immediately without needing to reinstall 
+        the package.
+        ee -e . manaku setup.py file undi ani chepthundi'''
