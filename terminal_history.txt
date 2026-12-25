@@ -1,0 +1,77 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261225124840
+Username: RAMALAKSHMI\munag
+RunAs User: RAMALAKSHMI\munag
+Configuration Name: 
+Machine: RAMALAKSHMI (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\munag\AppData\Local\Programs\Microsoft VS Code\5333c1dd67\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 6300
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is .\terminal_history.txt
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        terminal_history.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git add .
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git commit -m "terminal_history"
+[main 878db2b] terminal_history
+ 1 file changed, 20 insertions(+)
+ create mode 100644 terminal_history.txt
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git push orgin main
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git rm .\terminal_history.txt
+error: the following file has local modifications:
+    terminal_history.txt
+(use --cached to keep the file, or -f to force removal)
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git rm terminal_history.txt
+error: the following file has local modifications:
+    terminal_history.txt
+(use --cached to keep the file, or -f to force removal)
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git rm -f .\terminal_history.txt
+rm 'terminal_history.txt'
+Unlink of file 'terminal_history.txt' failed. Should I try again? (y/n) y
+Unlink of file 'terminal_history.txt' failed. Should I try again? (y/n) y
+Unlink of file 'terminal_history.txt' failed. Should I try again? (y/n) fatal: git rm: 'terminal_history.txt': Invalid argument
+(venv) TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git rm --cached .\terminal_history.txt
+rm 'terminal_history.txt'
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git commit -m "Remove terminal history file"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git push origin main
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git rm terminal_history.txt
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git rm  .\terminal_history.txt
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
