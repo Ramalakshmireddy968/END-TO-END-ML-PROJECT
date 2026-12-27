@@ -163,3 +163,20 @@ e replaced by CRLF the next time Git touches it
 (venv) git status
 
 ]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git rm -f .\terminal_history.txt
+
+(venv) TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git add .
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git status
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git commit -m "EDA and Pewpossing"
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
+(venv) git push -u origin main
+
+]633;D;0]633;A]633;P;Cwd=D:\x5cEND TO END ML PROJECT;d641fa21-8358-4787-818d-c50110308d22PS D:\END TO END ML PROJECT> ]633;B
