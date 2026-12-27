@@ -5,6 +5,7 @@ seaborn
 scikit-learn
 catboost
 xgboost
+flask
 # -e .    
 # '''#this is map to setup.py file in the current directory so that we can install 
 #         the package in editable mode.it will install 

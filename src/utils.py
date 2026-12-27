@@ -1,4 +1,4 @@
-
+'''here in this we write common function for complete project'''
 # Import os module to work with file paths and directories
 import os
 
@@ -45,4 +45,35 @@ def save_object(file_path, obj):
 
         # Raise custom exception if saving fails
         raise CustomException(e, sys)
+    
+    
+# --------------------------------------------------
+# FUNCTION 2: LOAD OBJECT
+# --------------------------------------------------
+# this comes form predict_pipeline file
+# to load all pkl files
+def load_object(file_path):
+
+    try:
+
+        # Check whether the file exists
+        if not os.path.exists(file_path):
+
+            # Raise an error if the file is missing
+            raise FileNotFoundError(f"File not found: {file_path}")
+
+        # Load the saved object using joblib
+        obj = joblib.load(file_path)
+
+        # Log successful loading
+        logger.info(f"Object loaded successfully from: {file_path}")
+
+        # Return the loaded object
+        return obj
+
+    except Exception as e:
+
+        # Raise custom exception if loading fails
+        raise CustomException(e, sys)
+
 
