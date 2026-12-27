@@ -57,7 +57,7 @@ class DataTransformation:
         self.data_transformation_config = DataTransformationConfig()
 
     # This method creates the preprocessing object
-    def get_data_transformer_object(self):
+    def get_data_transformer_object(self, dataframe):
 
         try:
 
@@ -65,6 +65,12 @@ class DataTransformation:
             numerical_columns = [
                 "int64", "float64"
             ]
+            numerical_features = dataframe.select_dtypes(
+                include=numerical_columns
+            ).columns.tolist()
+            categorical_features = dataframe.select_dtypes(
+                exclude=numerical_columns
+            ).columns.tolist()
 
             # Create numerical preprocessing pipeline
             numerical_pipeline = Pipeline(
@@ -106,15 +112,11 @@ class DataTransformation:
 
                     # Apply numerical pipeline to numerical columns
                     ("num_pipeline", numerical_pipeline,
-                     lambda df: df.select_dtypes(
-                         include=numerical_columns
-                     ).columns.tolist()),
+                     numerical_features),
 
                     # Apply categorical pipeline to categorical columns
                     ("cat_pipeline", categorical_pipeline,
-                     lambda df: df.select_dtypes(
-                         exclude=numerical_columns
-                     ).columns.tolist())
+                     categorical_features)
 
                 ]
 
@@ -163,7 +165,9 @@ class DataTransformation:
             target_feature_test_df = test_df[target_column_name]
 
             # Create preprocessing object
-            preprocessing_obj = self.get_data_transformer_object()
+            preprocessing_obj = self.get_data_transformer_object(
+                input_feature_train_df
+            )
 
             # Fit preprocessing on training data and transform it
             input_feature_train_arr = preprocessing_obj.fit_transform(
@@ -244,6 +248,6 @@ if __name__ == "__main__":
 
     print("Preprocessor saved at:", preprocessor_path)
 
-
+# eppudu edi run chestee both data_ingestion,data_transformation run avutai
 
 
